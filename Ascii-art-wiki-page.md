@@ -31,7 +31,7 @@ TODO: more ascii art
                   /'    |   |    \
                 /    /  |   | \   \
               /    / |  |   |  \   \        
-             (   /   |  """"   |\   \      OMNOMNOMNOMNOMNOMNOMNOMNOM
+             (   /   |  """"   |\   \     'sup son <3
              | /   / /^\    /^\  \  _|           
               ~   | |   |  |   | | ~
                   | |__O|__|O__| |
